@@ -140,3 +140,4 @@ const KG_PER_MILE = 0.41;
 export function milesEquivalent(kgCO2e: number): number {
   return kgCO2e / KG_PER_MILE;
 }
+// good enough
